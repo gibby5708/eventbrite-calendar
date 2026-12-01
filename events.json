@@ -469,6 +469,42 @@
       }
     },
     {
+      "id": "2005726880091",
+      "name": {
+        "text": "Topgolf Business Owner Meetup at Topgolf Gilbert",
+        "html": "Topgolf Business Owner Meetup at Topgolf Gilbert"
+      },
+      "summary": "Two free guest visits, with golf included, for new guests at Topgolf Gilbert. Fridays, 12–2 PM Arizona time.",
+      "description": {
+        "text": "Two free guest visits, with golf included, for new guests at Topgolf Gilbert. Fridays, 12–2 PM Arizona time."
+      },
+      "url": "https://www.eventbrite.com/e/topgolf-business-owner-meetup-at-topgolf-gilbert-tickets-2005726880091",
+      "logo": {
+        "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198398309%2F539141404543%2F1%2Foriginal.20261120-155138?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.061&fp-y=0.397&s=40398c3b17901b68300f98d105415cce",
+        "original": {
+          "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198398309%2F539141404543%2F1%2Foriginal.20261120-155138?auto=format%2Ccompress&q=75&sharp=10&s=cf5f9cf33f0ff1f7b6fd187ce7683efb"
+        }
+      },
+      "start": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-01-08T19:00:00Z",
+        "local": "2027-01-08T12:00:00"
+      },
+      "end": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-01-08T21:00:00Z",
+        "local": "2027-01-08T14:00:00"
+      },
+      "online_event": false,
+      "venue": {
+        "name": "Topgolf Gilbert",
+        "address": {
+          "localized_address_display": "1689 South Santan Village Parkway, Gilbert, AZ 85295",
+          "address_1": "1689 South Santan Village Parkway"
+        }
+      }
+    },
+    {
       "id": "2003844215992",
       "name": {
         "text": "Network Together | Phoenix Connections",
@@ -486,13 +522,13 @@
         }
       },
       "start": {
-        "timezone": "America/Los_Angeles",
-        "utc": "2027-01-12T19:00:00Z",
+        "timezone": "America/Phoenix",
+        "utc": "2027-01-12T18:00:00Z",
         "local": "2027-01-12T11:00:00"
       },
       "end": {
-        "timezone": "America/Los_Angeles",
-        "utc": "2027-01-12T20:30:00Z",
+        "timezone": "America/Phoenix",
+        "utc": "2027-01-12T19:30:00Z",
         "local": "2027-01-12T12:30:00"
       },
       "online_event": false,
@@ -613,6 +649,42 @@
       }
     },
     {
+      "id": "2005727533044",
+      "name": {
+        "text": "Topgolf Business Owner Meetup at Topgolf Gilbert",
+        "html": "Topgolf Business Owner Meetup at Topgolf Gilbert"
+      },
+      "summary": "Two free guest visits, with golf included, for new guests at Topgolf Gilbert. Fridays, 12–2 PM Arizona time.",
+      "description": {
+        "text": "Two free guest visits, with golf included, for new guests at Topgolf Gilbert. Fridays, 12–2 PM Arizona time."
+      },
+      "url": "https://www.eventbrite.com/e/topgolf-business-owner-meetup-at-topgolf-gilbert-tickets-2005727533044",
+      "logo": {
+        "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198398309%2F539141404543%2F1%2Foriginal.20261120-155138?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.061&fp-y=0.397&s=40398c3b17901b68300f98d105415cce",
+        "original": {
+          "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198398309%2F539141404543%2F1%2Foriginal.20261120-155138?auto=format%2Ccompress&q=75&sharp=10&s=cf5f9cf33f0ff1f7b6fd187ce7683efb"
+        }
+      },
+      "start": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-01-15T19:00:00Z",
+        "local": "2027-01-15T12:00:00"
+      },
+      "end": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-01-15T21:00:00Z",
+        "local": "2027-01-15T14:00:00"
+      },
+      "online_event": false,
+      "venue": {
+        "name": "Topgolf Gilbert",
+        "address": {
+          "localized_address_display": "1689 South Santan Village Parkway, Gilbert, AZ 85295",
+          "address_1": "1689 South Santan Village Parkway"
+        }
+      }
+    },
+    {
       "id": "2004975104510",
       "name": {
         "text": "The Women's Boardroom | Monthly Working Sessions for Women Entrepreneurs",
@@ -681,6 +753,42 @@
         "address": {
           "localized_address_display": "",
           "address_1": ""
+        }
+      }
+    },
+    {
+      "id": "2005728133841",
+      "name": {
+        "text": "Topgolf Business Owner Meetup at Topgolf Gilbert",
+        "html": "Topgolf Business Owner Meetup at Topgolf Gilbert"
+      },
+      "summary": "Two free guest visits, with golf included, for new guests at Topgolf Gilbert. Fridays, 12–2 PM Arizona time.",
+      "description": {
+        "text": "Two free guest visits, with golf included, for new guests at Topgolf Gilbert. Fridays, 12–2 PM Arizona time."
+      },
+      "url": "https://www.eventbrite.com/e/topgolf-business-owner-meetup-at-topgolf-gilbert-tickets-2005728133841",
+      "logo": {
+        "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198398309%2F539141404543%2F1%2Foriginal.20261120-155138?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.061&fp-y=0.397&s=40398c3b17901b68300f98d105415cce",
+        "original": {
+          "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198398309%2F539141404543%2F1%2Foriginal.20261120-155138?auto=format%2Ccompress&q=75&sharp=10&s=cf5f9cf33f0ff1f7b6fd187ce7683efb"
+        }
+      },
+      "start": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-01-22T19:00:00Z",
+        "local": "2027-01-22T12:00:00"
+      },
+      "end": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-01-22T21:00:00Z",
+        "local": "2027-01-22T14:00:00"
+      },
+      "online_event": false,
+      "venue": {
+        "name": "Topgolf Gilbert",
+        "address": {
+          "localized_address_display": "1689 South Santan Village Parkway, Gilbert, AZ 85295",
+          "address_1": "1689 South Santan Village Parkway"
         }
       }
     },
@@ -757,6 +865,42 @@
       }
     },
     {
+      "id": "2005728539053",
+      "name": {
+        "text": "Topgolf Business Owner Meetup at Topgolf Gilbert",
+        "html": "Topgolf Business Owner Meetup at Topgolf Gilbert"
+      },
+      "summary": "Two free guest visits, with golf included, for new guests at Topgolf Gilbert. Fridays, 12–2 PM Arizona time.",
+      "description": {
+        "text": "Two free guest visits, with golf included, for new guests at Topgolf Gilbert. Fridays, 12–2 PM Arizona time."
+      },
+      "url": "https://www.eventbrite.com/e/topgolf-business-owner-meetup-at-topgolf-gilbert-tickets-2005728539053",
+      "logo": {
+        "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198398309%2F539141404543%2F1%2Foriginal.20261120-155138?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.061&fp-y=0.397&s=40398c3b17901b68300f98d105415cce",
+        "original": {
+          "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198398309%2F539141404543%2F1%2Foriginal.20261120-155138?auto=format%2Ccompress&q=75&sharp=10&s=cf5f9cf33f0ff1f7b6fd187ce7683efb"
+        }
+      },
+      "start": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-01-29T19:00:00Z",
+        "local": "2027-01-29T12:00:00"
+      },
+      "end": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-01-29T21:00:00Z",
+        "local": "2027-01-29T14:00:00"
+      },
+      "online_event": false,
+      "venue": {
+        "name": "Topgolf Gilbert",
+        "address": {
+          "localized_address_display": "1689 South Santan Village Parkway, Gilbert, AZ 85295",
+          "address_1": "1689 South Santan Village Parkway"
+        }
+      }
+    },
+    {
       "id": "2004962244044",
       "name": {
         "text": "Network Together I Mesa Connections",
@@ -829,6 +973,42 @@
       }
     },
     {
+      "id": "2005728585191",
+      "name": {
+        "text": "Topgolf Business Owner Meetup at Topgolf Gilbert",
+        "html": "Topgolf Business Owner Meetup at Topgolf Gilbert"
+      },
+      "summary": "Two free guest visits, with golf included, for new guests at Topgolf Gilbert. Fridays, 12–2 PM Arizona time.",
+      "description": {
+        "text": "Two free guest visits, with golf included, for new guests at Topgolf Gilbert. Fridays, 12–2 PM Arizona time."
+      },
+      "url": "https://www.eventbrite.com/e/topgolf-business-owner-meetup-at-topgolf-gilbert-tickets-2005728585191",
+      "logo": {
+        "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198398309%2F539141404543%2F1%2Foriginal.20261120-155138?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.061&fp-y=0.397&s=40398c3b17901b68300f98d105415cce",
+        "original": {
+          "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198398309%2F539141404543%2F1%2Foriginal.20261120-155138?auto=format%2Ccompress&q=75&sharp=10&s=cf5f9cf33f0ff1f7b6fd187ce7683efb"
+        }
+      },
+      "start": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-02-05T19:00:00Z",
+        "local": "2027-02-05T12:00:00"
+      },
+      "end": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-02-05T21:00:00Z",
+        "local": "2027-02-05T14:00:00"
+      },
+      "online_event": false,
+      "venue": {
+        "name": "Topgolf Gilbert",
+        "address": {
+          "localized_address_display": "1689 South Santan Village Parkway, Gilbert, AZ 85295",
+          "address_1": "1689 South Santan Village Parkway"
+        }
+      }
+    },
+    {
       "id": "2004961522887",
       "name": {
         "text": "Network Together | Phoenix Connections",
@@ -846,13 +1026,13 @@
         }
       },
       "start": {
-        "timezone": "America/Los_Angeles",
-        "utc": "2027-02-09T19:00:00Z",
+        "timezone": "America/Phoenix",
+        "utc": "2027-02-09T18:00:00Z",
         "local": "2027-02-09T11:00:00"
       },
       "end": {
-        "timezone": "America/Los_Angeles",
-        "utc": "2027-02-09T20:30:00Z",
+        "timezone": "America/Phoenix",
+        "utc": "2027-02-09T19:30:00Z",
         "local": "2027-02-09T12:30:00"
       },
       "online_event": false,
@@ -937,6 +1117,42 @@
       }
     },
     {
+      "id": "2005728650386",
+      "name": {
+        "text": "Topgolf Business Owner Meetup at Topgolf Gilbert",
+        "html": "Topgolf Business Owner Meetup at Topgolf Gilbert"
+      },
+      "summary": "Two free guest visits, with golf included, for new guests at Topgolf Gilbert. Fridays, 12–2 PM Arizona time.",
+      "description": {
+        "text": "Two free guest visits, with golf included, for new guests at Topgolf Gilbert. Fridays, 12–2 PM Arizona time."
+      },
+      "url": "https://www.eventbrite.com/e/topgolf-business-owner-meetup-at-topgolf-gilbert-tickets-2005728650386",
+      "logo": {
+        "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198398309%2F539141404543%2F1%2Foriginal.20261120-155138?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.061&fp-y=0.397&s=40398c3b17901b68300f98d105415cce",
+        "original": {
+          "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198398309%2F539141404543%2F1%2Foriginal.20261120-155138?auto=format%2Ccompress&q=75&sharp=10&s=cf5f9cf33f0ff1f7b6fd187ce7683efb"
+        }
+      },
+      "start": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-02-12T19:00:00Z",
+        "local": "2027-02-12T12:00:00"
+      },
+      "end": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-02-12T21:00:00Z",
+        "local": "2027-02-12T14:00:00"
+      },
+      "online_event": false,
+      "venue": {
+        "name": "Topgolf Gilbert",
+        "address": {
+          "localized_address_display": "1689 South Santan Village Parkway, Gilbert, AZ 85295",
+          "address_1": "1689 South Santan Village Parkway"
+        }
+      }
+    },
+    {
       "id": "2004975974111",
       "name": {
         "text": "The Women's Boardroom | Monthly Working Sessions for Women Entrepreneurs",
@@ -1005,6 +1221,42 @@
         "address": {
           "localized_address_display": "",
           "address_1": ""
+        }
+      }
+    },
+    {
+      "id": "2005728741659",
+      "name": {
+        "text": "Topgolf Business Owner Meetup at Topgolf Gilbert",
+        "html": "Topgolf Business Owner Meetup at Topgolf Gilbert"
+      },
+      "summary": "Two free guest visits, with golf included, for new guests at Topgolf Gilbert. Fridays, 12–2 PM Arizona time.",
+      "description": {
+        "text": "Two free guest visits, with golf included, for new guests at Topgolf Gilbert. Fridays, 12–2 PM Arizona time."
+      },
+      "url": "https://www.eventbrite.com/e/topgolf-business-owner-meetup-at-topgolf-gilbert-tickets-2005728741659",
+      "logo": {
+        "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198398309%2F539141404543%2F1%2Foriginal.20261120-155138?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.061&fp-y=0.397&s=40398c3b17901b68300f98d105415cce",
+        "original": {
+          "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198398309%2F539141404543%2F1%2Foriginal.20261120-155138?auto=format%2Ccompress&q=75&sharp=10&s=cf5f9cf33f0ff1f7b6fd187ce7683efb"
+        }
+      },
+      "start": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-02-19T19:00:00Z",
+        "local": "2027-02-19T12:00:00"
+      },
+      "end": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-02-19T21:00:00Z",
+        "local": "2027-02-19T14:00:00"
+      },
+      "online_event": false,
+      "venue": {
+        "name": "Topgolf Gilbert",
+        "address": {
+          "localized_address_display": "1689 South Santan Village Parkway, Gilbert, AZ 85295",
+          "address_1": "1689 South Santan Village Parkway"
         }
       }
     },
@@ -1081,6 +1333,42 @@
       }
     },
     {
+      "id": "2005728781779",
+      "name": {
+        "text": "Topgolf Business Owner Meetup at Topgolf Gilbert",
+        "html": "Topgolf Business Owner Meetup at Topgolf Gilbert"
+      },
+      "summary": "Two free guest visits, with golf included, for new guests at Topgolf Gilbert. Fridays, 12–2 PM Arizona time.",
+      "description": {
+        "text": "Two free guest visits, with golf included, for new guests at Topgolf Gilbert. Fridays, 12–2 PM Arizona time."
+      },
+      "url": "https://www.eventbrite.com/e/topgolf-business-owner-meetup-at-topgolf-gilbert-tickets-2005728781779",
+      "logo": {
+        "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198398309%2F539141404543%2F1%2Foriginal.20261120-155138?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.061&fp-y=0.397&s=40398c3b17901b68300f98d105415cce",
+        "original": {
+          "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198398309%2F539141404543%2F1%2Foriginal.20261120-155138?auto=format%2Ccompress&q=75&sharp=10&s=cf5f9cf33f0ff1f7b6fd187ce7683efb"
+        }
+      },
+      "start": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-02-26T19:00:00Z",
+        "local": "2027-02-26T12:00:00"
+      },
+      "end": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-02-26T21:00:00Z",
+        "local": "2027-02-26T14:00:00"
+      },
+      "online_event": false,
+      "venue": {
+        "name": "Topgolf Gilbert",
+        "address": {
+          "localized_address_display": "1689 South Santan Village Parkway, Gilbert, AZ 85295",
+          "address_1": "1689 South Santan Village Parkway"
+        }
+      }
+    },
+    {
       "id": "2005099317033",
       "name": {
         "text": "Global Authorship Impact Forum –  Connect. Publish. Influence.",
@@ -1117,6 +1405,42 @@
       }
     },
     {
+      "id": "2005728842962",
+      "name": {
+        "text": "Topgolf Business Owner Meetup at Topgolf Gilbert",
+        "html": "Topgolf Business Owner Meetup at Topgolf Gilbert"
+      },
+      "summary": "Two free guest visits, with golf included, for new guests at Topgolf Gilbert. Fridays, 12–2 PM Arizona time.",
+      "description": {
+        "text": "Two free guest visits, with golf included, for new guests at Topgolf Gilbert. Fridays, 12–2 PM Arizona time."
+      },
+      "url": "https://www.eventbrite.com/e/topgolf-business-owner-meetup-at-topgolf-gilbert-tickets-2005728842962",
+      "logo": {
+        "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198398309%2F539141404543%2F1%2Foriginal.20261120-155138?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.061&fp-y=0.397&s=40398c3b17901b68300f98d105415cce",
+        "original": {
+          "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198398309%2F539141404543%2F1%2Foriginal.20261120-155138?auto=format%2Ccompress&q=75&sharp=10&s=cf5f9cf33f0ff1f7b6fd187ce7683efb"
+        }
+      },
+      "start": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-03-05T19:00:00Z",
+        "local": "2027-03-05T12:00:00"
+      },
+      "end": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-03-05T21:00:00Z",
+        "local": "2027-03-05T14:00:00"
+      },
+      "online_event": false,
+      "venue": {
+        "name": "Topgolf Gilbert",
+        "address": {
+          "localized_address_display": "1689 South Santan Village Parkway, Gilbert, AZ 85295",
+          "address_1": "1689 South Santan Village Parkway"
+        }
+      }
+    },
+    {
       "id": "2004961678352",
       "name": {
         "text": "Network Together | Phoenix Connections",
@@ -1134,13 +1458,13 @@
         }
       },
       "start": {
-        "timezone": "America/Los_Angeles",
-        "utc": "2027-03-09T19:00:00Z",
+        "timezone": "America/Phoenix",
+        "utc": "2027-03-09T18:00:00Z",
         "local": "2027-03-09T11:00:00"
       },
       "end": {
-        "timezone": "America/Los_Angeles",
-        "utc": "2027-03-09T20:30:00Z",
+        "timezone": "America/Phoenix",
+        "utc": "2027-03-09T19:30:00Z",
         "local": "2027-03-09T12:30:00"
       },
       "online_event": false,
@@ -1185,6 +1509,42 @@
         "address": {
           "localized_address_display": "",
           "address_1": ""
+        }
+      }
+    },
+    {
+      "id": "2005728906151",
+      "name": {
+        "text": "Topgolf Business Owner Meetup at Topgolf Gilbert",
+        "html": "Topgolf Business Owner Meetup at Topgolf Gilbert"
+      },
+      "summary": "Two free guest visits, with golf included, for new guests at Topgolf Gilbert. Fridays, 12–2 PM Arizona time.",
+      "description": {
+        "text": "Two free guest visits, with golf included, for new guests at Topgolf Gilbert. Fridays, 12–2 PM Arizona time."
+      },
+      "url": "https://www.eventbrite.com/e/topgolf-business-owner-meetup-at-topgolf-gilbert-tickets-2005728906151",
+      "logo": {
+        "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198398309%2F539141404543%2F1%2Foriginal.20261120-155138?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.061&fp-y=0.397&s=40398c3b17901b68300f98d105415cce",
+        "original": {
+          "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198398309%2F539141404543%2F1%2Foriginal.20261120-155138?auto=format%2Ccompress&q=75&sharp=10&s=cf5f9cf33f0ff1f7b6fd187ce7683efb"
+        }
+      },
+      "start": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-03-12T19:00:00Z",
+        "local": "2027-03-12T12:00:00"
+      },
+      "end": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-03-12T21:00:00Z",
+        "local": "2027-03-12T14:00:00"
+      },
+      "online_event": false,
+      "venue": {
+        "name": "Topgolf Gilbert",
+        "address": {
+          "localized_address_display": "1689 South Santan Village Parkway, Gilbert, AZ 85295",
+          "address_1": "1689 South Santan Village Parkway"
         }
       }
     },
@@ -1293,6 +1653,78 @@
         "address": {
           "localized_address_display": "",
           "address_1": ""
+        }
+      }
+    },
+    {
+      "id": "2005728996421",
+      "name": {
+        "text": "Topgolf Business Owner Meetup at Topgolf Gilbert",
+        "html": "Topgolf Business Owner Meetup at Topgolf Gilbert"
+      },
+      "summary": "Two free guest visits, with golf included, for new guests at Topgolf Gilbert. Fridays, 12–2 PM Arizona time.",
+      "description": {
+        "text": "Two free guest visits, with golf included, for new guests at Topgolf Gilbert. Fridays, 12–2 PM Arizona time."
+      },
+      "url": "https://www.eventbrite.com/e/topgolf-business-owner-meetup-at-topgolf-gilbert-tickets-2005728996421",
+      "logo": {
+        "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198398309%2F539141404543%2F1%2Foriginal.20261120-155138?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.061&fp-y=0.397&s=40398c3b17901b68300f98d105415cce",
+        "original": {
+          "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198398309%2F539141404543%2F1%2Foriginal.20261120-155138?auto=format%2Ccompress&q=75&sharp=10&s=cf5f9cf33f0ff1f7b6fd187ce7683efb"
+        }
+      },
+      "start": {
+        "timezone": "America/Los_Angeles",
+        "utc": "2027-03-19T19:00:00Z",
+        "local": "2027-03-19T12:00:00"
+      },
+      "end": {
+        "timezone": "America/Los_Angeles",
+        "utc": "2027-03-19T21:00:00Z",
+        "local": "2027-03-19T14:00:00"
+      },
+      "online_event": false,
+      "venue": {
+        "name": "Topgolf Gilbert",
+        "address": {
+          "localized_address_display": "1689 South Santan Village Parkway, Gilbert, AZ 85295",
+          "address_1": "1689 South Santan Village Parkway"
+        }
+      }
+    },
+    {
+      "id": "2005729090703",
+      "name": {
+        "text": "Topgolf Business Owner Meetup at Topgolf Gilbert",
+        "html": "Topgolf Business Owner Meetup at Topgolf Gilbert"
+      },
+      "summary": "Two free guest visits, with golf included, for new guests at Topgolf Gilbert. Fridays, 12–2 PM Arizona time.",
+      "description": {
+        "text": "Two free guest visits, with golf included, for new guests at Topgolf Gilbert. Fridays, 12–2 PM Arizona time."
+      },
+      "url": "https://www.eventbrite.com/e/topgolf-business-owner-meetup-at-topgolf-gilbert-tickets-2005729090703",
+      "logo": {
+        "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198398309%2F539141404543%2F1%2Foriginal.20261120-155138?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.061&fp-y=0.397&s=40398c3b17901b68300f98d105415cce",
+        "original": {
+          "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198398309%2F539141404543%2F1%2Foriginal.20261120-155138?auto=format%2Ccompress&q=75&sharp=10&s=cf5f9cf33f0ff1f7b6fd187ce7683efb"
+        }
+      },
+      "start": {
+        "timezone": "America/Los_Angeles",
+        "utc": "2027-03-26T19:00:00Z",
+        "local": "2027-03-26T12:00:00"
+      },
+      "end": {
+        "timezone": "America/Los_Angeles",
+        "utc": "2027-03-26T21:00:00Z",
+        "local": "2027-03-26T14:00:00"
+      },
+      "online_event": false,
+      "venue": {
+        "name": "Topgolf Gilbert",
+        "address": {
+          "localized_address_display": "1689 South Santan Village Parkway, Gilbert, AZ 85295",
+          "address_1": "1689 South Santan Village Parkway"
         }
       }
     },
@@ -1478,5 +1910,5 @@
     }
   ],
   "organizationId": "541479920363",
-  "updatedAt": "2026-12-01T09:58:11.455Z"
+  "updatedAt": "2026-12-01T22:33:06.313Z"
 }
