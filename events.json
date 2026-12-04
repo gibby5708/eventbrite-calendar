@@ -1,78 +1,6 @@
 {
   "events": [
     {
-      "id": "2005055294360",
-      "name": {
-        "text": "iNET Pura Vida Connect",
-        "html": "iNET Pura Vida Connect"
-      },
-      "summary": "A weekly online room for expats and internationally based professionals building life and business beyond borders.",
-      "description": {
-        "text": "A weekly online room for expats and internationally based professionals building life and business beyond borders."
-      },
-      "url": "https://www.eventbrite.com/e/inet-pura-vida-connect-tickets-2005055294360",
-      "logo": {
-        "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1181217867%2F539141404543%2F1%2Foriginal.20260401-173342?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.167&fp-y=0.423&s=36878e776a9ff605fbbdf5697fee247b",
-        "original": {
-          "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1181217867%2F539141404543%2F1%2Foriginal.20260401-173342?auto=format%2Ccompress&q=75&sharp=10&s=76ced4e675cf2169a4d425a2f68e15c6"
-        }
-      },
-      "start": {
-        "timezone": "America/Phoenix",
-        "utc": "2026-12-03T14:00:00Z",
-        "local": "2026-12-03T07:00:00"
-      },
-      "end": {
-        "timezone": "America/Phoenix",
-        "utc": "2026-12-03T15:00:00Z",
-        "local": "2026-12-03T08:00:00"
-      },
-      "online_event": true,
-      "venue": {
-        "name": "",
-        "address": {
-          "localized_address_display": "",
-          "address_1": ""
-        }
-      }
-    },
-    {
-      "id": "2005095937926",
-      "name": {
-        "text": "Global Authorship Impact Forum –  Connect. Publish. Influence.",
-        "html": "Global Authorship Impact Forum –  Connect. Publish. Influence."
-      },
-      "summary": "Learn from Entrepreneur Authors. Become an Entrepreneur Author. Grow Your Authority, Influence & Impact.",
-      "description": {
-        "text": "Learn from Entrepreneur Authors. Become an Entrepreneur Author. Grow Your Authority, Influence & Impact."
-      },
-      "url": "https://www.eventbrite.com/e/global-authorship-impact-forum-connect-publish-influence-tickets-2005095937926",
-      "logo": {
-        "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1188475715%2F539141404543%2F1%2Foriginal.20260708-180546?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.977&fp-y=0.297&s=9a2351aea830be2358dd5d2eb9241a76",
-        "original": {
-          "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1188475715%2F539141404543%2F1%2Foriginal.20260708-180546?auto=format%2Ccompress&q=75&sharp=10&s=5f1630c230484a343bb6e4d4a6a771fe"
-        }
-      },
-      "start": {
-        "timezone": "America/Phoenix",
-        "utc": "2026-12-03T18:00:00Z",
-        "local": "2026-12-03T11:00:00"
-      },
-      "end": {
-        "timezone": "America/Phoenix",
-        "utc": "2026-12-03T19:15:00Z",
-        "local": "2026-12-03T12:15:00"
-      },
-      "online_event": true,
-      "venue": {
-        "name": "",
-        "address": {
-          "localized_address_display": "",
-          "address_1": ""
-        }
-      }
-    },
-    {
       "id": "2005057464852",
       "name": {
         "text": "WOW Networking",
@@ -1874,5 +1802,5 @@
     }
   ],
   "organizationId": "541479920363",
-  "updatedAt": "2026-12-03T09:28:40.723Z"
+  "updatedAt": "2026-12-04T06:59:39.702Z"
 }
