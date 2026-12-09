@@ -1,42 +1,6 @@
 {
   "events": [
     {
-      "id": "2005057464852",
-      "name": {
-        "text": "WOW Networking",
-        "html": "WOW Networking"
-      },
-      "summary": "The community for Entrepreneurs, Business Owners, and Influencers to come together.",
-      "description": {
-        "text": "The community for Entrepreneurs, Business Owners, and Influencers to come together."
-      },
-      "url": "https://www.eventbrite.com/e/wow-networking-tickets-2005057464852",
-      "logo": {
-        "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1181216548%2F539141404543%2F1%2Foriginal.20260401-172028?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.176&fp-y=0.384&s=c3b36c93b2deff1934370644c8298c7f",
-        "original": {
-          "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1181216548%2F539141404543%2F1%2Foriginal.20260401-172028?auto=format%2Ccompress&q=75&sharp=10&s=d4b49b19c347e4f9be1e3f47b9e29eda"
-        }
-      },
-      "start": {
-        "timezone": "America/Phoenix",
-        "utc": "2026-12-09T20:00:00Z",
-        "local": "2026-12-09T13:00:00"
-      },
-      "end": {
-        "timezone": "America/Phoenix",
-        "utc": "2026-12-09T21:00:00Z",
-        "local": "2026-12-09T14:00:00"
-      },
-      "online_event": true,
-      "venue": {
-        "name": "",
-        "address": {
-          "localized_address_display": "",
-          "address_1": ""
-        }
-      }
-    },
-    {
       "id": "2005057013502",
       "name": {
         "text": "iNET Pura Vida Connect",
@@ -361,6 +325,42 @@
       }
     },
     {
+      "id": "2006339994934",
+      "name": {
+        "text": "WOW - Winning on Wednesday Networking",
+        "html": "WOW - Winning on Wednesday Networking"
+      },
+      "summary": "Meet business owners, exchange knowledge, discover resources, and build relationships that can lead to new business opportunities.",
+      "description": {
+        "text": "Meet business owners, exchange knowledge, discover resources, and build relationships that can lead to new business opportunities."
+      },
+      "url": "https://www.eventbrite.com/e/wow-winning-on-wednesday-networking-tickets-2006339994934",
+      "logo": {
+        "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199503029%2F539141404543%2F1%2Foriginal.20261209-193536?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.883&fp-y=0.169&s=23255dc48f52d0ad8b89baecfa8810c2",
+        "original": {
+          "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199503029%2F539141404543%2F1%2Foriginal.20261209-193536?auto=format%2Ccompress&q=75&sharp=10&s=82dcc4f10e56f1f2a33c21e71ef1b4e2"
+        }
+      },
+      "start": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-01-06T20:00:00Z",
+        "local": "2027-01-06T13:00:00"
+      },
+      "end": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-01-06T21:00:00Z",
+        "local": "2027-01-06T14:00:00"
+      },
+      "online_event": true,
+      "venue": {
+        "name": "",
+        "address": {
+          "localized_address_display": "",
+          "address_1": ""
+        }
+      }
+    },
+    {
       "id": "2005726880091",
       "name": {
         "text": "Topgolf Business Owner Meetup at Topgolf Gilbert",
@@ -429,6 +429,42 @@
         "address": {
           "localized_address_display": "1010 E Missouri Ave., Phoenix, AZ 85014",
           "address_1": "1010 E Missouri Ave."
+        }
+      }
+    },
+    {
+      "id": "2006351162336",
+      "name": {
+        "text": "WOW - Winning on Wednesday Networking",
+        "html": "WOW - Winning on Wednesday Networking"
+      },
+      "summary": "Meet business owners, exchange knowledge, discover resources, and build relationships that can lead to new business opportunities.",
+      "description": {
+        "text": "Meet business owners, exchange knowledge, discover resources, and build relationships that can lead to new business opportunities."
+      },
+      "url": "https://www.eventbrite.com/e/wow-winning-on-wednesday-networking-tickets-2006351162336",
+      "logo": {
+        "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199503029%2F539141404543%2F1%2Foriginal.20261209-193536?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.883&fp-y=0.169&s=23255dc48f52d0ad8b89baecfa8810c2",
+        "original": {
+          "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199503029%2F539141404543%2F1%2Foriginal.20261209-193536?auto=format%2Ccompress&q=75&sharp=10&s=82dcc4f10e56f1f2a33c21e71ef1b4e2"
+        }
+      },
+      "start": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-01-13T20:00:00Z",
+        "local": "2027-01-13T13:00:00"
+      },
+      "end": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-01-13T21:00:00Z",
+        "local": "2027-01-13T14:00:00"
+      },
+      "online_event": true,
+      "venue": {
+        "name": "",
+        "address": {
+          "localized_address_display": "",
+          "address_1": ""
         }
       }
     },
@@ -613,6 +649,42 @@
       }
     },
     {
+      "id": "2006351333849",
+      "name": {
+        "text": "WOW - Winning on Wednesday Networking",
+        "html": "WOW - Winning on Wednesday Networking"
+      },
+      "summary": "Meet business owners, exchange knowledge, discover resources, and build relationships that can lead to new business opportunities.",
+      "description": {
+        "text": "Meet business owners, exchange knowledge, discover resources, and build relationships that can lead to new business opportunities."
+      },
+      "url": "https://www.eventbrite.com/e/wow-winning-on-wednesday-networking-tickets-2006351333849",
+      "logo": {
+        "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199503029%2F539141404543%2F1%2Foriginal.20261209-193536?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.883&fp-y=0.169&s=23255dc48f52d0ad8b89baecfa8810c2",
+        "original": {
+          "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199503029%2F539141404543%2F1%2Foriginal.20261209-193536?auto=format%2Ccompress&q=75&sharp=10&s=82dcc4f10e56f1f2a33c21e71ef1b4e2"
+        }
+      },
+      "start": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-01-20T20:00:00Z",
+        "local": "2027-01-20T13:00:00"
+      },
+      "end": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-01-20T21:00:00Z",
+        "local": "2027-01-20T14:00:00"
+      },
+      "online_event": true,
+      "venue": {
+        "name": "",
+        "address": {
+          "localized_address_display": "",
+          "address_1": ""
+        }
+      }
+    },
+    {
       "id": "2005098564783",
       "name": {
         "text": "Global Authorship Impact Forum –  Connect. Publish. Influence.",
@@ -681,6 +753,42 @@
         "address": {
           "localized_address_display": "1689 South Santan Village Parkway, Gilbert, AZ 85295",
           "address_1": "1689 South Santan Village Parkway"
+        }
+      }
+    },
+    {
+      "id": "2006351474269",
+      "name": {
+        "text": "WOW - Winning on Wednesday Networking",
+        "html": "WOW - Winning on Wednesday Networking"
+      },
+      "summary": "Meet business owners, exchange knowledge, discover resources, and build relationships that can lead to new business opportunities.",
+      "description": {
+        "text": "Meet business owners, exchange knowledge, discover resources, and build relationships that can lead to new business opportunities."
+      },
+      "url": "https://www.eventbrite.com/e/wow-winning-on-wednesday-networking-tickets-2006351474269",
+      "logo": {
+        "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199503029%2F539141404543%2F1%2Foriginal.20261209-193536?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.883&fp-y=0.169&s=23255dc48f52d0ad8b89baecfa8810c2",
+        "original": {
+          "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199503029%2F539141404543%2F1%2Foriginal.20261209-193536?auto=format%2Ccompress&q=75&sharp=10&s=82dcc4f10e56f1f2a33c21e71ef1b4e2"
+        }
+      },
+      "start": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-01-27T20:00:00Z",
+        "local": "2027-01-27T13:00:00"
+      },
+      "end": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-01-27T21:00:00Z",
+        "local": "2027-01-27T14:00:00"
+      },
+      "online_event": true,
+      "venue": {
+        "name": "",
+        "address": {
+          "localized_address_display": "",
+          "address_1": ""
         }
       }
     },
@@ -829,6 +937,42 @@
       }
     },
     {
+      "id": "2006351581590",
+      "name": {
+        "text": "WOW - Winning on Wednesday Networking",
+        "html": "WOW - Winning on Wednesday Networking"
+      },
+      "summary": "Meet business owners, exchange knowledge, discover resources, and build relationships that can lead to new business opportunities.",
+      "description": {
+        "text": "Meet business owners, exchange knowledge, discover resources, and build relationships that can lead to new business opportunities."
+      },
+      "url": "https://www.eventbrite.com/e/wow-winning-on-wednesday-networking-tickets-2006351581590",
+      "logo": {
+        "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199503029%2F539141404543%2F1%2Foriginal.20261209-193536?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.883&fp-y=0.169&s=23255dc48f52d0ad8b89baecfa8810c2",
+        "original": {
+          "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199503029%2F539141404543%2F1%2Foriginal.20261209-193536?auto=format%2Ccompress&q=75&sharp=10&s=82dcc4f10e56f1f2a33c21e71ef1b4e2"
+        }
+      },
+      "start": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-02-03T20:00:00Z",
+        "local": "2027-02-03T13:00:00"
+      },
+      "end": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-02-03T21:00:00Z",
+        "local": "2027-02-03T14:00:00"
+      },
+      "online_event": true,
+      "venue": {
+        "name": "",
+        "address": {
+          "localized_address_display": "",
+          "address_1": ""
+        }
+      }
+    },
+    {
       "id": "2005098945923",
       "name": {
         "text": "Global Authorship Impact Forum –  Connect. Publish. Influence.",
@@ -933,6 +1077,42 @@
         "address": {
           "localized_address_display": "1010 E Missouri Ave., Phoenix, AZ 85014",
           "address_1": "1010 E Missouri Ave."
+        }
+      }
+    },
+    {
+      "id": "2006351670857",
+      "name": {
+        "text": "WOW - Winning on Wednesday Networking",
+        "html": "WOW - Winning on Wednesday Networking"
+      },
+      "summary": "Meet business owners, exchange knowledge, discover resources, and build relationships that can lead to new business opportunities.",
+      "description": {
+        "text": "Meet business owners, exchange knowledge, discover resources, and build relationships that can lead to new business opportunities."
+      },
+      "url": "https://www.eventbrite.com/e/wow-winning-on-wednesday-networking-tickets-2006351670857",
+      "logo": {
+        "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199503029%2F539141404543%2F1%2Foriginal.20261209-193536?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.883&fp-y=0.169&s=23255dc48f52d0ad8b89baecfa8810c2",
+        "original": {
+          "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199503029%2F539141404543%2F1%2Foriginal.20261209-193536?auto=format%2Ccompress&q=75&sharp=10&s=82dcc4f10e56f1f2a33c21e71ef1b4e2"
+        }
+      },
+      "start": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-02-10T20:00:00Z",
+        "local": "2027-02-10T13:00:00"
+      },
+      "end": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-02-10T21:00:00Z",
+        "local": "2027-02-10T14:00:00"
+      },
+      "online_event": true,
+      "venue": {
+        "name": "",
+        "address": {
+          "localized_address_display": "",
+          "address_1": ""
         }
       }
     },
@@ -1081,6 +1261,42 @@
       }
     },
     {
+      "id": "2006351795229",
+      "name": {
+        "text": "WOW - Winning on Wednesday Networking",
+        "html": "WOW - Winning on Wednesday Networking"
+      },
+      "summary": "Meet business owners, exchange knowledge, discover resources, and build relationships that can lead to new business opportunities.",
+      "description": {
+        "text": "Meet business owners, exchange knowledge, discover resources, and build relationships that can lead to new business opportunities."
+      },
+      "url": "https://www.eventbrite.com/e/wow-winning-on-wednesday-networking-tickets-2006351795229",
+      "logo": {
+        "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199503029%2F539141404543%2F1%2Foriginal.20261209-193536?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.883&fp-y=0.169&s=23255dc48f52d0ad8b89baecfa8810c2",
+        "original": {
+          "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199503029%2F539141404543%2F1%2Foriginal.20261209-193536?auto=format%2Ccompress&q=75&sharp=10&s=82dcc4f10e56f1f2a33c21e71ef1b4e2"
+        }
+      },
+      "start": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-02-17T20:00:00Z",
+        "local": "2027-02-17T13:00:00"
+      },
+      "end": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-02-17T21:00:00Z",
+        "local": "2027-02-17T14:00:00"
+      },
+      "online_event": true,
+      "venue": {
+        "name": "",
+        "address": {
+          "localized_address_display": "",
+          "address_1": ""
+        }
+      }
+    },
+    {
       "id": "2005099122451",
       "name": {
         "text": "Global Authorship Impact Forum –  Connect. Publish. Influence.",
@@ -1149,6 +1365,42 @@
         "address": {
           "localized_address_display": "1689 South Santan Village Parkway, Gilbert, AZ 85295",
           "address_1": "1689 South Santan Village Parkway"
+        }
+      }
+    },
+    {
+      "id": "2006351960724",
+      "name": {
+        "text": "WOW - Winning on Wednesday Networking",
+        "html": "WOW - Winning on Wednesday Networking"
+      },
+      "summary": "Meet business owners, exchange knowledge, discover resources, and build relationships that can lead to new business opportunities.",
+      "description": {
+        "text": "Meet business owners, exchange knowledge, discover resources, and build relationships that can lead to new business opportunities."
+      },
+      "url": "https://www.eventbrite.com/e/wow-winning-on-wednesday-networking-tickets-2006351960724",
+      "logo": {
+        "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199503029%2F539141404543%2F1%2Foriginal.20261209-193536?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.883&fp-y=0.169&s=23255dc48f52d0ad8b89baecfa8810c2",
+        "original": {
+          "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199503029%2F539141404543%2F1%2Foriginal.20261209-193536?auto=format%2Ccompress&q=75&sharp=10&s=82dcc4f10e56f1f2a33c21e71ef1b4e2"
+        }
+      },
+      "start": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-02-24T20:00:00Z",
+        "local": "2027-02-24T13:00:00"
+      },
+      "end": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-02-24T21:00:00Z",
+        "local": "2027-02-24T14:00:00"
+      },
+      "online_event": true,
+      "venue": {
+        "name": "",
+        "address": {
+          "localized_address_display": "",
+          "address_1": ""
         }
       }
     },
@@ -1261,6 +1513,42 @@
       }
     },
     {
+      "id": "2006352040964",
+      "name": {
+        "text": "WOW - Winning on Wednesday Networking",
+        "html": "WOW - Winning on Wednesday Networking"
+      },
+      "summary": "Meet business owners, exchange knowledge, discover resources, and build relationships that can lead to new business opportunities.",
+      "description": {
+        "text": "Meet business owners, exchange knowledge, discover resources, and build relationships that can lead to new business opportunities."
+      },
+      "url": "https://www.eventbrite.com/e/wow-winning-on-wednesday-networking-tickets-2006352040964",
+      "logo": {
+        "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199503029%2F539141404543%2F1%2Foriginal.20261209-193536?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.883&fp-y=0.169&s=23255dc48f52d0ad8b89baecfa8810c2",
+        "original": {
+          "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199503029%2F539141404543%2F1%2Foriginal.20261209-193536?auto=format%2Ccompress&q=75&sharp=10&s=82dcc4f10e56f1f2a33c21e71ef1b4e2"
+        }
+      },
+      "start": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-03-03T20:00:00Z",
+        "local": "2027-03-03T13:00:00"
+      },
+      "end": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-03-03T21:00:00Z",
+        "local": "2027-03-03T14:00:00"
+      },
+      "online_event": true,
+      "venue": {
+        "name": "",
+        "address": {
+          "localized_address_display": "",
+          "address_1": ""
+        }
+      }
+    },
+    {
       "id": "2005099317033",
       "name": {
         "text": "Global Authorship Impact Forum –  Connect. Publish. Influence.",
@@ -1365,6 +1653,42 @@
         "address": {
           "localized_address_display": "1010 E Missouri Ave., Phoenix, AZ 85014",
           "address_1": "1010 E Missouri Ave."
+        }
+      }
+    },
+    {
+      "id": "2006352395023",
+      "name": {
+        "text": "WOW - Winning on Wednesday Networking",
+        "html": "WOW - Winning on Wednesday Networking"
+      },
+      "summary": "Meet business owners, exchange knowledge, discover resources, and build relationships that can lead to new business opportunities.",
+      "description": {
+        "text": "Meet business owners, exchange knowledge, discover resources, and build relationships that can lead to new business opportunities."
+      },
+      "url": "https://www.eventbrite.com/e/wow-winning-on-wednesday-networking-tickets-2006352395023",
+      "logo": {
+        "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199503029%2F539141404543%2F1%2Foriginal.20261209-193536?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.883&fp-y=0.169&s=23255dc48f52d0ad8b89baecfa8810c2",
+        "original": {
+          "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199503029%2F539141404543%2F1%2Foriginal.20261209-193536?auto=format%2Ccompress&q=75&sharp=10&s=82dcc4f10e56f1f2a33c21e71ef1b4e2"
+        }
+      },
+      "start": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-03-10T19:00:00Z",
+        "local": "2027-03-10T12:00:00"
+      },
+      "end": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-03-10T20:00:00Z",
+        "local": "2027-03-10T13:00:00"
+      },
+      "online_event": true,
+      "venue": {
+        "name": "",
+        "address": {
+          "localized_address_display": "",
+          "address_1": ""
         }
       }
     },
@@ -1477,6 +1801,42 @@
       }
     },
     {
+      "id": "2006352680878",
+      "name": {
+        "text": "WOW - Winning on Wednesday Networking",
+        "html": "WOW - Winning on Wednesday Networking"
+      },
+      "summary": "Meet business owners, exchange knowledge, discover resources, and build relationships that can lead to new business opportunities.",
+      "description": {
+        "text": "Meet business owners, exchange knowledge, discover resources, and build relationships that can lead to new business opportunities."
+      },
+      "url": "https://www.eventbrite.com/e/wow-winning-on-wednesday-networking-tickets-2006352680878",
+      "logo": {
+        "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199503029%2F539141404543%2F1%2Foriginal.20261209-193536?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.883&fp-y=0.169&s=23255dc48f52d0ad8b89baecfa8810c2",
+        "original": {
+          "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199503029%2F539141404543%2F1%2Foriginal.20261209-193536?auto=format%2Ccompress&q=75&sharp=10&s=82dcc4f10e56f1f2a33c21e71ef1b4e2"
+        }
+      },
+      "start": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-03-17T19:00:00Z",
+        "local": "2027-03-17T12:00:00"
+      },
+      "end": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-03-17T20:00:00Z",
+        "local": "2027-03-17T13:00:00"
+      },
+      "online_event": true,
+      "venue": {
+        "name": "",
+        "address": {
+          "localized_address_display": "",
+          "address_1": ""
+        }
+      }
+    },
+    {
       "id": "2005099680119",
       "name": {
         "text": "Global Authorship Impact Forum –  Connect. Publish. Influence.",
@@ -1585,6 +1945,42 @@
       }
     },
     {
+      "id": "2006352881478",
+      "name": {
+        "text": "WOW - Winning on Wednesday Networking",
+        "html": "WOW - Winning on Wednesday Networking"
+      },
+      "summary": "Meet business owners, exchange knowledge, discover resources, and build relationships that can lead to new business opportunities.",
+      "description": {
+        "text": "Meet business owners, exchange knowledge, discover resources, and build relationships that can lead to new business opportunities."
+      },
+      "url": "https://www.eventbrite.com/e/wow-winning-on-wednesday-networking-tickets-2006352881478",
+      "logo": {
+        "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199503029%2F539141404543%2F1%2Foriginal.20261209-193536?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.883&fp-y=0.169&s=23255dc48f52d0ad8b89baecfa8810c2",
+        "original": {
+          "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199503029%2F539141404543%2F1%2Foriginal.20261209-193536?auto=format%2Ccompress&q=75&sharp=10&s=82dcc4f10e56f1f2a33c21e71ef1b4e2"
+        }
+      },
+      "start": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-03-24T19:00:00Z",
+        "local": "2027-03-24T12:00:00"
+      },
+      "end": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-03-24T20:00:00Z",
+        "local": "2027-03-24T13:00:00"
+      },
+      "online_event": true,
+      "venue": {
+        "name": "",
+        "address": {
+          "localized_address_display": "",
+          "address_1": ""
+        }
+      }
+    },
+    {
       "id": "2005729090703",
       "name": {
         "text": "Topgolf Business Owner Meetup at Topgolf Gilbert",
@@ -1617,6 +2013,42 @@
         "address": {
           "localized_address_display": "1689 South Santan Village Parkway, Gilbert, AZ 85295",
           "address_1": "1689 South Santan Village Parkway"
+        }
+      }
+    },
+    {
+      "id": "2006353039952",
+      "name": {
+        "text": "WOW - Winning on Wednesday Networking",
+        "html": "WOW - Winning on Wednesday Networking"
+      },
+      "summary": "Meet business owners, exchange knowledge, discover resources, and build relationships that can lead to new business opportunities.",
+      "description": {
+        "text": "Meet business owners, exchange knowledge, discover resources, and build relationships that can lead to new business opportunities."
+      },
+      "url": "https://www.eventbrite.com/e/wow-winning-on-wednesday-networking-tickets-2006353039952",
+      "logo": {
+        "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199503029%2F539141404543%2F1%2Foriginal.20261209-193536?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.883&fp-y=0.169&s=23255dc48f52d0ad8b89baecfa8810c2",
+        "original": {
+          "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199503029%2F539141404543%2F1%2Foriginal.20261209-193536?auto=format%2Ccompress&q=75&sharp=10&s=82dcc4f10e56f1f2a33c21e71ef1b4e2"
+        }
+      },
+      "start": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-03-31T19:00:00Z",
+        "local": "2027-03-31T12:00:00"
+      },
+      "end": {
+        "timezone": "America/Phoenix",
+        "utc": "2027-03-31T20:00:00Z",
+        "local": "2027-03-31T13:00:00"
+      },
+      "online_event": true,
+      "venue": {
+        "name": "",
+        "address": {
+          "localized_address_display": "",
+          "address_1": ""
         }
       }
     },
@@ -1802,5 +2234,5 @@
     }
   ],
   "organizationId": "541479920363",
-  "updatedAt": "2026-12-09T18:48:13.206Z"
+  "updatedAt": "2026-12-09T23:30:26.706Z"
 }
