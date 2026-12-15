@@ -51,4 +51,4 @@ After GitHub Pages is live, paste this into GoHighLevel and replace the URL with
 
 ## Auto updates
 
-The GitHub Action checks Eventbrite on a schedule and republishes the calendar. It can also be run manually from the Actions tab whenever you want an immediate update.
+The live calendar checks the existing Google Apps Script feed and the GitHub Actions snapshot on page load and every five minutes. It shows the newest successful snapshot. The Apps Script trigger is configured to fetch Eventbrite about every five minutes. GitHub can delay scheduled runs, and the Actions tab also offers a manual refresh.

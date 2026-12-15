@@ -203,13 +203,61 @@
         });
     }
 
-    return fetch(url, { cache: "no-store", headers: { Accept: "application/json" } })
+    return loadJson(url);
+  }
+
+  function loadJson(url, signal) {
+    return fetch(url, { cache: "no-store", headers: { Accept: "application/json" }, signal: signal })
       .then(function (response) {
         if (!response.ok) {
           throw new Error("Eventbrite request failed with status " + response.status);
         }
         return response.json();
       });
+  }
+
+  function loadDatedFeed(url, timeoutMs) {
+    var controller = new AbortController();
+    var timeout = window.setTimeout(function () {
+      controller.abort();
+    }, timeoutMs);
+
+    return loadJson(url, controller.signal)
+      .then(function (payload) {
+        if (!payload || payload.error || !Array.isArray(payload.events)) {
+          return null;
+        }
+
+        var updatedAt = Date.parse(payload.updatedAt);
+        return Number.isFinite(updatedAt) ? { payload: payload, updatedAt: updatedAt } : null;
+      })
+      .catch(function () {
+        return null;
+      })
+      .finally(function () {
+        window.clearTimeout(timeout);
+      });
+  }
+
+  function loadNewestCalendarPayload(config) {
+    if (!config.backupUrl) {
+      return loadCalendarPayload(config.proxyUrl, config);
+    }
+
+    return Promise.all([
+      loadDatedFeed(config.proxyUrl, config.primaryLoadTimeoutMs),
+      loadDatedFeed(config.backupUrl, config.primaryLoadTimeoutMs)
+    ]).then(function (feeds) {
+      var primary = feeds[0];
+      var backup = feeds[1];
+      if (primary && (!backup || primary.updatedAt >= backup.updatedAt)) {
+        return primary.payload;
+      }
+      if (backup) {
+        return backup.payload;
+      }
+      throw new Error("Could not load Eventbrite events.");
+    });
   }
 
   function createEventCard(event, compact, timezone) {
@@ -388,7 +436,7 @@
     this.error = "";
     this.render();
 
-    loadCalendarPayload(this.config.proxyUrl, this.config)
+    loadNewestCalendarPayload(this.config)
       .then(function (payload) {
         self.applyPayload(payload);
       })
