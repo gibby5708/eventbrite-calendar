@@ -1,78 +1,6 @@
 {
   "events": [
     {
-      "id": "2005053607314",
-      "name": {
-        "text": "Phoenix Holiday Business Showcase",
-        "html": "Phoenix Holiday Business Showcase"
-      },
-      "summary": "Meet local business owners, make valuable connections, shop for the holidays, and discover new opportunities. Free admission!",
-      "description": {
-        "text": "Meet local business owners, make valuable connections, shop for the holidays, and discover new opportunities. Free admission!"
-      },
-      "url": "https://www.eventbrite.com/e/phoenix-holiday-business-showcase-tickets-2005053607314",
-      "logo": {
-        "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198278355%2F539141404543%2F1%2Foriginal.20261118-214730?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=1d1b6a6200b07c16bd2af6cc349db2c2",
-        "original": {
-          "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198278355%2F539141404543%2F1%2Foriginal.20261118-214730?auto=format%2Ccompress&q=75&sharp=10&s=a36eaa6ecc19ab448e2acda3955d322a"
-        }
-      },
-      "start": {
-        "timezone": "America/Phoenix",
-        "utc": "2026-12-16T17:00:00Z",
-        "local": "2026-12-16T10:00:00"
-      },
-      "end": {
-        "timezone": "America/Phoenix",
-        "utc": "2026-12-16T19:00:00Z",
-        "local": "2026-12-16T12:00:00"
-      },
-      "online_event": false,
-      "venue": {
-        "name": "1010 E Missouri Ave",
-        "address": {
-          "localized_address_display": "1010 East Missouri Avenue, Phoenix, AZ 85014",
-          "address_1": "1010 East Missouri Avenue"
-        }
-      }
-    },
-    {
-      "id": "2005057492936",
-      "name": {
-        "text": "WOW Networking",
-        "html": "WOW Networking"
-      },
-      "summary": "The community for Entrepreneurs, Business Owners, and Influencers to come together.",
-      "description": {
-        "text": "The community for Entrepreneurs, Business Owners, and Influencers to come together."
-      },
-      "url": "https://www.eventbrite.com/e/wow-networking-tickets-2005057492936",
-      "logo": {
-        "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1181216548%2F539141404543%2F1%2Foriginal.20260401-172028?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.176&fp-y=0.384&s=c3b36c93b2deff1934370644c8298c7f",
-        "original": {
-          "url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1181216548%2F539141404543%2F1%2Foriginal.20260401-172028?auto=format%2Ccompress&q=75&sharp=10&s=d4b49b19c347e4f9be1e3f47b9e29eda"
-        }
-      },
-      "start": {
-        "timezone": "America/Phoenix",
-        "utc": "2026-12-16T20:00:00Z",
-        "local": "2026-12-16T13:00:00"
-      },
-      "end": {
-        "timezone": "America/Phoenix",
-        "utc": "2026-12-16T21:00:00Z",
-        "local": "2026-12-16T14:00:00"
-      },
-      "online_event": true,
-      "venue": {
-        "name": "",
-        "address": {
-          "localized_address_display": "",
-          "address_1": ""
-        }
-      }
-    },
-    {
       "id": "2005101322030",
       "name": {
         "text": "525 Men's END-OF-YEAR AWARDS BUFFET",
@@ -2270,5 +2198,5 @@
     }
   ],
   "organizationId": "541479920363",
-  "updatedAt": "2026-12-16T18:25:46.613Z"
+  "updatedAt": "2026-12-17T00:33:32.511Z"
 }
